@@ -1,0 +1,30 @@
+<img src="assets/hero.svg" width="100%" alt="siriius, software &amp; AI engineer. Os pingos dos dois is são as estrelas Sirius A e Sirius B em órbita.">
+
+<br>
+
+<p align="center">
+  Oi, eu sou o Leonardo.<br>
+  Software Engineer | AI Engineer | Full Stack Developer<br>
+  TypeScript • Node.js • React • PostgreSQL<br>
+  Software Development • Automation &amp; Real-Time Systems
+</p>
+
+<p align="center">
+  <a href="https://siriius1.github.io/gang-wars/"><img src="assets/btn-jogar.svg" height="42" alt="Jogar Gang Wars"></a>
+  <a href="https://www.linkedin.com/in/leonardo-gomes-b12959197"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
+  <a href="https://x.com/LeoBsads"><img src="assets/btn-x.svg" height="42" alt="X"></a>
+</p>
+
+### Projetos
+
+<a href="https://siriius1.github.io/gang-wars/"><img src="assets/gang-wars.webp" width="49%" alt="Partida de Gang Wars: quatro gangues disputam o fliperama no centro da cidade, na chuva"></a>
+<a href="https://mercado-estoque-leo.leobsads12.chatgpt.site"><img src="assets/mercado-mais.webp" width="49%" alt="Mercado+, gestão de estoque simples e completa"></a>
+
+**[Gang Wars](https://github.com/Siriius1/gang-wars)** é um jogo de estratégia em tempo real: quatro gangues, um bairro inspirado em Tóquio, todas contra todas. Dá para jogar contra o computador ou online, de 2 a 4 pessoas, direto entre os navegadores, sem servidor no meio.<br>
+<sub>TypeScript · Vite · Vitest &nbsp;—&nbsp; <a href="https://siriius1.github.io/gang-wars/">jogar agora</a></sub>
+
+**[Mercado+](https://github.com/Siriius1/MercadoEstoque)** cuida de um mercado inteiro: estoque, frente de caixa com PIX, fornecedores, funcionários e relatórios. A demonstração abre sem criar conta.<br>
+<sub>TypeScript · React · Next.js · Python · FastAPI · PostgreSQL &nbsp;—&nbsp; <a href="https://mercado-estoque-leo.leobsads12.chatgpt.site">testar a demonstração</a></sub>
+
+**[Calculadora científica](https://github.com/Siriius1/calculadora)** entende expressões como `3(4 + 1)` e `2^3^2` com um parser próprio, sem `eval()`.<br>
+<sub>JavaScript, sem dependências</sub>
