@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="siriius, software &amp; AI engineer. Os pingos dos dois is são as estrelas Sirius A e Sirius B em órbita.">
+<img src="assets/hero.svg" width="100%" alt="SIIRIUS, software &amp; AI engineer. Um S dourado atravessado por uma estrela brilha no peito do Cão Maior.">
 
 <br>
 
@@ -21,7 +21,7 @@
 <a href="https://siriius1.github.io/gang-wars/"><img src="assets/gang-wars.webp" width="49%" alt="Partida de Gang Wars: quatro gangues disputam o fliperama no centro da cidade, na chuva"></a>
 <a href="https://mercado-estoque-leo.leobsads12.chatgpt.site"><img src="assets/mercado-mais.webp" width="49%" alt="Mercado+, gestão de estoque simples e completa"></a>
 
-**[Gang Wars](https://github.com/Siriius1/gang-wars)** é um jogo de estratégia em tempo real: quatro gangues, um bairro inspirado em Tóquio, todas contra todas. Dá para jogar contra o computador ou online, de 2 a 4 pessoas, direto entre os navegadores, sem servidor no meio.<br>
+**[Gang Wars](https://github.com/Siriius1/gang-wars)** é um jogo de estratégia em tempo real: quatro gangues, um bairro inspirado em Tóquio, todas contra todas. Dá para jogar contra o computador ou online, de 2 a 4 pessoas, direto entre os navegadores, sem servidor de jogo.<br>
 <sub>TypeScript · Vite · Vitest &nbsp;—&nbsp; <a href="https://siriius1.github.io/gang-wars/">jogar agora</a></sub>
 
 **[Mercado+](https://github.com/Siriius1/MercadoEstoque)** cuida de um mercado inteiro: estoque, frente de caixa com PIX, fornecedores, funcionários e relatórios. A demonstração abre sem criar conta.<br>
