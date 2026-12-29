@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://siirius.vercel.app"><img src="assets/btn-portfolio.svg" height="42" alt="Portfólio"></a>
   <a href="https://siriius1.github.io/gang-wars/"><img src="assets/btn-jogar.svg" height="42" alt="Jogar Gang Wars"></a>
   <a href="https://www.linkedin.com/in/leonardo-gomes-b12959197"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
   <a href="https://x.com/LeoBsads"><img src="assets/btn-x.svg" height="42" alt="X"></a>
