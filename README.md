@@ -16,6 +16,8 @@
   <a href="https://x.com/LeoBsads"><img src="assets/btn-x.svg" height="42" alt="X"></a>
 </p>
 
+<img src="assets/dog.svg" width="100%" alt="O Cão Maior corre pela página com a estrela Sirius no peito">
+
 ### Projetos
 
 <a href="https://siriius1.github.io/gang-wars/"><img src="assets/gang-wars.webp" width="49%" alt="Partida de Gang Wars: quatro gangues disputam o fliperama no centro da cidade, na chuva"></a>
