@@ -1,13 +1,6 @@
-<img src="assets/hero.svg" width="100%" alt="SIIRIUS, software &amp; AI engineer. Um S dourado atravessado por uma estrela brilha no peito do Cão Maior.">
+<img src="assets/hero.svg" width="100%" alt="SIIRIUS. Software Engineer, AI Engineer, Full Stack Developer. TypeScript, Node.js, React, PostgreSQL. Software Development, Automation &amp; Real-Time Systems.">
 
 <br>
-
-<p align="center">
-  Oi, eu sou o Leonardo.<br>
-  Software Engineer | AI Engineer | Full Stack Developer<br>
-  TypeScript • Node.js • React • PostgreSQL<br>
-  Software Development • Automation &amp; Real-Time Systems
-</p>
 
 <p align="center">
   <a href="https://siirius.vercel.app"><img src="assets/btn-portfolio.svg" height="42" alt="Portfólio"></a>
