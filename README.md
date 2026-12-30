@@ -22,8 +22,10 @@
 **[Mercado+](https://github.com/Siriius1/MercadoEstoque)** cuida de um mercado inteiro: estoque, frente de caixa com PIX, fornecedores, funcionários e relatórios. A demonstração abre sem criar conta.<br>
 <sub>TypeScript · React · Next.js · Python · FastAPI · PostgreSQL &nbsp;—&nbsp; <a href="https://mercado-estoque-leo.leobsads12.chatgpt.site">testar a demonstração</a></sub>
 
+<a href="https://siirius.vercel.app/#clipe"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/zeta-clipe-parado.webp"><img src="assets/zeta-clipe.webp" width="99%" alt="Três cenas do clipe animado do Zeta: ele dorme ao lado do PC, coloca uma música no meio do jogo e aparece com o nome dele. Clique para assistir"></picture></a>
+
 **[Zeta](https://siirius.vercel.app/#zeta)** é um assistente de voz para Windows, em português. Trabalha em segundo plano: mesmo no meio de um jogo, você pede e ele faz por trás, sem minimizar a tela. No Spotify, a música começa sem a janela aparecer.<br>
-<sub>C# · Whisper · llama.cpp · Qwen &nbsp;—&nbsp; <a href="https://siirius.vercel.app/#zeta">ver funcionando</a></sub>
+<sub>C# · Whisper · llama.cpp · Qwen &nbsp;—&nbsp; <a href="https://siirius.vercel.app/#clipe">ver o clipe</a> · <a href="https://siirius.vercel.app/#zeta">ver funcionando</a></sub>
 
 **[Calculadora científica](https://github.com/Siriius1/calculadora)** entende expressões como `3(4 + 1)` e `2^3^2` com um parser próprio, sem `eval()`.<br>
 <sub>JavaScript, sem dependências</sub>
